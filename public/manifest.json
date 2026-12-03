@@ -1,1 +1,9 @@
-
+{
+  "name": "Liga Pro - Gestão de Campeonatos",
+  "short_name": "Liga Pro",
+  "description": "Gestão profissional de campeonatos de futebol",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#071b35"
+}
